@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this article, please cite it as below."
+title: "The 1-Hour Weekly AI Research Workflow for Small Businesses"
+type: article
+authors:
+  - family-names: "Iftekhar-Ur-Rahman"
+    given-names: "Syed"
+    orcid: "https://orcid.org/0009-0002-8414-8346"
+    affiliation: "LearnersCare LLC"
+date-released: 2026-11-30
+version: 1.0.0
+license: CC-BY-4.0
+url: "https://learnerscare.com/weekly-ai-research-workflow-small-business/"
+repository-code: "https://github.com/IftekharSadat/weekly-ai-research-workflow-small-business"
+abstract: "A one-hour weekly research routine for small businesses that gives each AI tool one job: Perplexity gathers sourced answers, Claude analyses them, and Word with Copilot turns the result into a briefing and slide deck, followed by a five-minute check."
+keywords:
+  - AI research workflow
+  - small business
+  - Perplexity
+  - Claude
+  - Microsoft Copilot
